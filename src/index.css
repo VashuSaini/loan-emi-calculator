@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --navy: #0f2a6b;
+  --blue: #1d4ed8;
+  --text: #0b1b3f;
+  --muted: #4b5563;
+  --border: #dbe3ef;
+  --card-shadow: 0 20px 50px -20px rgba(30, 64, 175, 0.25);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; margin: 0; }
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(160deg, #f5f8fe 0%, #eef3fc 60%, #e6eefb 100%);
+}
+
+button, input { font: inherit; }
